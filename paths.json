@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/Andrews/newrelic/language-masters/en:/",
+    "/content/Andrews/newrelic/language-masters/en/:/en/",
+    "/content/Andrews/newrelic/configuration:/.helix/config.json",
+    "/content/Andrews/newrelic/metadata:/metadata.json",
+    "/content/Andrews/newrelic/redirects:/redirects.json",
+    "/content/Andrews/newrelic/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/Andrews/newrelic/",
+    "/content/dam/Andrews/newrelic/"
   ]
 }
